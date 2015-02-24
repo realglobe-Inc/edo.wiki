@@ -17,8 +17,10 @@ EDOは、以下のようなデータを安全に相互活用するプラット�
 + 購買記録データ（PSR;Personal Shopping Record）
 + 就業履歴データ（PJR;Personal Work Record）
 
-## コンポーネント
+### コンポーネント
+
 EDOの上で構築されたプラットフォームは、以下のようなコンポーネントに分けられます。
+
 + IdP（ID Providor）
     + ユーザー、利用側TAの認証を行い、そのID・属性値を被利用側SP/TAに提供する。
       プラットフォーム内に複数存在し得る。
@@ -30,7 +32,10 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 + DS（Discovery Service）
     + IdPが複数存在する場合のIdPの管理等を行う。
 
+### 構成
+
 EDOは以下の規定から構成されます。
+
 + [ユーザー認証プロトコル](authentication-proto)
 + [TA間連携プロトコル](authorization-proto)
 + [PDS仕様](pds-spec)
