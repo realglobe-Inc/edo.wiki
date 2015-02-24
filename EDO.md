@@ -17,3 +17,9 @@ EDOは、以下のようなデータを安全に相互活用するプラット�
 + 飲食記録データ（PDR;Personal Diet Record）
 + 購買記録データ（PSR;Personal Shopping Record）
 + 就業履歴データ（PJR;Personal Work Record）
+
+EDOは、以下のようなコンポーネントから構成されています。
++ IdP（ID Providor）
++ SP/TA（Service Providor / Trusted Agent）
++ PDS（Personal Data Store）
++ DS（Discovery Service）
