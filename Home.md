@@ -39,3 +39,7 @@ EDOは以下の規定から構成されます。
 + [ユーザー認証プロトコル](authentication-proto)
 + [TA間連携プロトコル](authorization-proto)
 + [PDS仕様](pds-spec)
+
+### ライセンス
+
+EDOは、GPLv3の下、提供しております。
