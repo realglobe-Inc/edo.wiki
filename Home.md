@@ -36,9 +36,10 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 
 EDOは以下の規定から構成されます。
 
-+ [ユーザー認証プロトコル](authentication-proto)
-+ [TA間連携プロトコル](authorization-proto)
-+ [PDS仕様](pds-spec)
++ [ユーザー認証プロトコル](user_authentication)
++ [TA間連携プロトコル](ta_cooperation)
++ [PDS権限管理プロトコル](pds_access_control)
++ [PDSデータアクセスAPI](pds_data)
 
 ### ライセンス
 
