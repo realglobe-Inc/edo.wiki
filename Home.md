@@ -36,8 +36,8 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 
 EDOは以下の規定から構成されます。
 
-+ [ユーザー認証プロトコル](user_authentication)
-+ [TA間連携プロトコル](ta_cooperation)
++ [ユーザー認証プロトコル](https://github.com/realglobe-Inc/edo/blob/master/user_authentication.md)
++ [TA間連携プロトコル](https://github.com/realglobe-Inc/edo/blob/master/ta_cooperation.md)
 + [PDS権限管理プロトコル](pds_access_control)
 + [PDSデータアクセスAPI](pds_data)
 
