@@ -38,7 +38,7 @@ EDOは以下の規定から構成されます。
 
 + [ユーザー認証プロトコル](https://github.com/realglobe-Inc/edo/blob/master/user_authentication.md)
 + [TA間連携プロトコル](https://github.com/realglobe-Inc/edo/blob/master/ta_cooperation.md)
-+ [PDS権限管理プロトコル](pds_access_control)
++ [PDS権限変更プロトコル](pds_access_control)
 + [PDSデータアクセスAPI](pds_data)
 
 ### ライセンス
