@@ -32,6 +32,8 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 + DS（Discovery Service）
     + IdPが複数存在する場合のIdPの管理等を行う。
 
+![EDOARCH](https://cloud.githubusercontent.com/assets/358623/6554256/e9df3c4c-c69c-11e4-9bf3-e945ac6aceb5.png)
+
 ### 構成
 
 EDOは以下の規定から構成されます。
