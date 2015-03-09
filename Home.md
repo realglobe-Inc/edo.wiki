@@ -45,4 +45,5 @@ EDOは以下の規定から構成されます。
 
 ### ライセンス
 
-EDOは、GPLv3の下、提供しております。
+EDOは、Apache License Version 2の下、提供しております。
+詳しくは、[LISENCE](https://github.com/realglobe-Inc/edo/blob/master/LICENSE)をご覧ください。
