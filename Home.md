@@ -26,7 +26,7 @@ EDOは、以下のようなデータを安全に相互活用するプラット�
 
 ## 2. コンポーネント
 
-![EDOARCH](https://cloud.githubusercontent.com/assets/358623/6554256/e9df3c4c-c69c-11e4-9bf3-e945ac6aceb5.png)
+![EDOARCH](https://cloud.githubusercontent.com/assets/358623/6572139/12d97c1e-c753-11e4-8fc9-b4fea23ce008.jpg)
 
 EDOの上で構築されたプラットフォームは、以下のようなコンポーネントに分けられます。
 
