@@ -5,7 +5,7 @@ EDOは、HTTPベースで構成されたプラットフォーム構築のため�
 株式会社リアルグローブが開発し、その実装である「[edo-toolkit](edo-toolkit)」と共に公開している、日本発のオープンソースプロジェクトです。
 
 
-## 目的
+## 1. 目的
 
 あらゆるパーソナルレコード（PxR;Personal x Record）を安全に相互活用できるコンパクトなプラットフォームを実現するスケーラブルなフレームワークを提供することを目的としています。
 
@@ -24,7 +24,7 @@ EDOは、以下のようなデータを安全に相互活用するプラット�
 + 購買記録データ（PSR;Personal Shopping Record）
 + 就業履歴データ（PWR;Personal Work Record）
 
-## コンポーネント
+## 2. コンポーネント
 
 ![EDOARCH](https://cloud.githubusercontent.com/assets/358623/6554256/e9df3c4c-c69c-11e4-9bf3-e945ac6aceb5.png)
 
@@ -42,7 +42,7 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
     + IdPが複数存在する場合のIdPの管理等を行う。
 
 
-## 構成要素
+## 3. 構成要素
 
 EDOは以下の規定から構成されます。
 
@@ -51,7 +51,7 @@ EDOは以下の規定から構成されます。
 + [PDS権限変更プロトコル](https://github.com/realglobe-Inc/edo/blob/master/pds_access_control.md)
 + [PDSデータアクセスAPI](https://github.com/realglobe-Inc/edo/blob/master/pds_data.md)
 
-## ライセンス
+## 4. ライセンス
 
 EDOは、Apache License Version 2の下、提供しております。
 詳しくは、[LISENCE](https://github.com/realglobe-Inc/edo/blob/master/LICENSE)をご覧ください。
