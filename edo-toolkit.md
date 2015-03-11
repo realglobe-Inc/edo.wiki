@@ -11,24 +11,24 @@ EDO の実装。
 TA の一部として、ユーザーと TA の受け入れ処理を代行する nginx モジュール。
 
 
-### [edo-access-proxy](https://github.com/realglobe-Inc/edo-toolkit/)
+### [edo-access-proxy](https://github.com/realglobe-Inc/edo-access-proxy/)
 
-* [Wiki](https://github.com/realglobe-Inc/edo-toolkit/wiki/edo-access-proxy)
-* [開発版](https://github.com/realglobe-Inc/edo-toolkit/tree/development)
+* [Wiki](https://github.com/realglobe-Inc/edo-access-proxy/wiki/)
+* [開発版](https://github.com/realglobe-Inc/edo-access-proxy/tree/development)
 
 TA の一部として、TA 間連携処理を代行するサーバー。
 
 
-### [edo-id-provider](https://github.com/realglobe-Inc/edo-toolkit/)
+### [edo-id-provider](https://github.com/realglobe-Inc/edo-id-provider/)
 
-* [開発版](https://github.com/realglobe-Inc/edo-toolkit/tree/development)
+* [開発版](https://github.com/realglobe-Inc/edo-id-provider/tree/development)
 
 IdP として、ユーザー認証や TA 間連携の仲介を担うサーバー。
 
 
-### [edo-idp-selector](https://github.com/realglobe-Inc/edo-toolkit/)
+### [edo-idp-selector](https://github.com/realglobe-Inc/edo-idp-selector/)
 
-* [開発版](https://github.com/realglobe-Inc/edo-toolkit/tree/development)
+* [開発版](https://github.com/realglobe-Inc/edo-idp-selector/tree/development)
 
 DS として、IdP の選択サービスを提供するサーバー。
 
