@@ -1,1 +1,1 @@
-Copyright 2015 realglobe, Inc.
+Copyright 2015 [realglobe, Inc.](http://realglobe.jp)
