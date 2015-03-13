@@ -46,12 +46,19 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 
 EDOは以下の規定から構成されます。
 
-+ [ユーザー認証プロトコル](https://github.com/realglobe-Inc/edo/blob/master/user_authentication.md)
-+ [TA間連携プロトコル](https://github.com/realglobe-Inc/edo/blob/master/ta_cooperation.md)
-+ [PDS権限変更プロトコル](https://github.com/realglobe-Inc/edo/blob/master/pds_access_control.md)
-+ [PDSデータアクセスAPI](https://github.com/realglobe-Inc/edo/blob/master/pds_data.md)
++ [ユーザー認証プロトコル]
++ [TA間連携プロトコル]
++ [PDS権限変更プロトコル]
++ [PDSデータアクセスAPI]
 
 ## 4. ライセンス
 
 EDOは、Apache License Version 2の下、提供しております。
 詳しくは、[LISENCE](https://github.com/realglobe-Inc/edo/blob/master/LICENSE)をご覧ください。
+
+
+<!-- 参照 -->
+[PDSデータアクセスAPI]: https://github.com/realglobe-Inc/edo/blob/master/pds_data.md
+[PDS権限変更プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/pds_access_control.md
+[TA間連携プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/ta_cooperation.md
+[ユーザー認証プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/user_authentication.md
