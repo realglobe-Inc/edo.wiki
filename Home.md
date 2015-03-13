@@ -31,17 +31,27 @@ EDOに基づいて構築したプラットフォームは、以下のような�
 
 EDOの上で構築されたプラットフォームは、以下のようなコンポーネントに分けられます。
 
-+ IdP（ID Providor）
-    + ユーザー認証を行い、そのID・属性値をSP/TAに提供する。
-      SP/TAからSP/TAへの処理の受け渡しを仲介する。
-      プラットフォーム内に複数存在し得る。
-+ SP/TA（Service Providor / Trusted Agent）
-    + IdPから通知されたID・属性値に基づきサービスを提供するアプリケーション。
-      他のSP/TAを利用することもできる。
-+ PDS（Personal Data Store）
-    + SP/TAの一種であり、ユーザー・SP/TAに対する柔軟なアクセス制御機能を備えたデータ置き場を提供する。
-+ DS（Discovery Service）
-    + IdPやSP/TAの登録情報を提供する。
+<dl>
+  <dt>IdP (ID Providor)</dt>
+  <dd>
+    ユーザー認証を行い、そのID・属性値をSP/TAに提供する。
+    SP/TAからSP/TAへの処理の受け渡しを仲介する。
+    プラットフォーム内に複数存在し得る。
+  </dd>
+  <dt>SP/TA (Service Providor / Trusted Agent)</dt>
+  <dd>
+    IdPから通知されたID・属性値に基づきサービスを提供するアプリケーション。
+    他のSP/TAを利用することもできる。
+  </dd>
+  <dt>PDS (Personal Data Store)</dt>
+  <dd>
+    SP/TAの一種であり、ユーザー・SP/TAに対する柔軟なアクセス制御機能を備えたデータ置き場を提供する。
+  </dd>
+  <dt>DS（Discovery Service）</dt>
+  <dd>
+    IdPやSP/TAの登録情報を提供する。
+  </dd>
+</dl>
 
 
 ## 3. 構成要素
