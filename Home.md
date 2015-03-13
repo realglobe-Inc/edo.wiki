@@ -1,6 +1,7 @@
 # EDO
 
-EDOは、HTTPベースで構成されたプラットフォーム構築のための仕様セットです。様々な主体によって運営されるアプリケーションが混在するプラットフォーム上で、安全性を担保しつつ、ユーザーのデータを相互に活用できるような枠組みを規定します。
+EDOは、HTTPベースで構成されたプラットフォーム構築のための仕様セットです。
+様々な主体によって運営されるアプリケーションが混在するプラットフォーム上で、安全性を担保しつつ、ユーザーのデータを相互に活用できるような枠組みを規定します。
 
 株式会社リアルグローブが開発し、その実装である「[edo-toolkit](edo-toolkit)」と共に公開している、日本発のオープンソースプロジェクトです。
 
@@ -13,10 +14,9 @@ EDOは、以下のことを目標としています。
 
 + パーソナルデータの安全な相互活用のために必要な規定を提供する。
 + HTTPベースのAPIを持つコンポーネントとして全てが部品化される。
-+ シボレスやオープンIDコネクトなどの従来技術と柔軟に組み合わせて拡張できる。
++ [Shibboleth]や[OpenID Connect]などの従来技術と柔軟に組み合わせて拡張できる。
 
-
-EDOは、以下のようなデータを安全に相互活用するプラットフォームの構築に適しています。
+EDOに基づいて構築したプラットフォームは、以下のようなデータの相互活用に適しています。
 
 + 学習記録データ（PLR;Personal Learning Record）
 + 健康/医療データ（PHR;Personal Healthcare Record）
@@ -24,14 +24,16 @@ EDOは、以下のようなデータを安全に相互活用するプラット�
 + 購買記録データ（PSR;Personal Shopping Record）
 + 就業履歴データ（PWR;Personal Work Record）
 
+
 ## 2. コンポーネント
 
-![EDOARCH](https://cloud.githubusercontent.com/assets/358623/6572139/12d97c1e-c753-11e4-8fc9-b4fea23ce008.jpg)
+![EDOのコンポーネント](https://cloud.githubusercontent.com/assets/358623/6572139/12d97c1e-c753-11e4-8fc9-b4fea23ce008.jpg)
 
 EDOの上で構築されたプラットフォームは、以下のようなコンポーネントに分けられます。
 
 + IdP（ID Providor）
-    + ユーザー、利用側TAの認証を行い、そのID・属性値を被利用側SP/TAに提供する。
+    + ユーザー認証を行い、そのID・属性値をSP/TAに提供する。
+      SP/TAからSP/TAへの処理の受け渡しを仲介する。
       プラットフォーム内に複数存在し得る。
 + SP/TA（Service Providor / Trusted Agent）
     + IdPから通知されたID・属性値に基づきサービスを提供するアプリケーション。
@@ -39,26 +41,29 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 + PDS（Personal Data Store）
     + SP/TAの一種であり、ユーザー・SP/TAに対する柔軟なアクセス制御機能を備えたデータ置き場を提供する。
 + DS（Discovery Service）
-    + IdPが複数存在する場合のIdPの管理等を行う。
+    + IdPやSP/TAの登録情報を提供する。
 
 
 ## 3. 構成要素
 
-EDOは以下の規定から構成されます。
+現在、EDOは以下の規定によって構成されます。
 
 + [ユーザー認証プロトコル]
 + [TA間連携プロトコル]
 + [PDS権限変更プロトコル]
 + [PDSデータアクセスAPI]
 
+
 ## 4. ライセンス
 
-EDOは、Apache License Version 2の下、提供しております。
+EDOは、Apache License, Version 2.0の下、提供しております。
 詳しくは、[LISENCE](https://github.com/realglobe-Inc/edo/blob/master/LICENSE)をご覧ください。
 
 
 <!-- 参照 -->
+[OpenID Connect]: http://openid.net/
 [PDSデータアクセスAPI]: https://github.com/realglobe-Inc/edo/blob/master/pds_data.md
 [PDS権限変更プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/pds_access_control.md
+[Shibboleth]: http://shibboleth.net/
 [TA間連携プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/ta_cooperation.md
 [ユーザー認証プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/user_authentication.md
