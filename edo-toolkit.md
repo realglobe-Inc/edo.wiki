@@ -10,7 +10,7 @@ EDO の実装。
 * [Wiki](https://github.com/realglobe-Inc/edo-auth/wiki)
 * [開発版](https://github.com/realglobe-Inc/edo-auth/tree/development)
 
-TA の一部として、ユーザーと TA の受け入れ処理を代行する nginx モジュール。
+TA の一部として、ユーザーと TA の受け入れ処理を代行する [nginx] モジュール。
 
 
 ### [edo-access-proxy]
@@ -48,3 +48,4 @@ PDS 機能を提供する。
 [edo-id-provider]: https://github.com/realglobe-Inc/edo-id-provider/
 [edo-idp-selector]: https://github.com/realglobe-Inc/edo-idp-selector/
 [edo-personal-cloud]: https://github.com/realglobe-Inc/edo-personal-cloud/
+[nginx]: http://nginx.org
