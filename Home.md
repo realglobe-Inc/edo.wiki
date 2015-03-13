@@ -70,6 +70,10 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 EDOは、Apache License, Version 2.0の下、提供しております。
 詳しくは、[LISENCE](https://github.com/realglobe-Inc/edo/blob/master/LICENSE)をご覧ください。
 
+## 5. 実績
+
+*2014年度
+    * EDOは、[先導的教育システム実証事業](http://www.soumu.go.jp/main_sosiki/joho_tsusin/kyouiku_joho-ka/sendou.html)にて、プラットフォーム基盤の一部として、採用されました。
 
 <!-- 参照 -->
 [OpenID Connect]: http://openid.net/
