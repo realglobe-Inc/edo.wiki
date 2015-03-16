@@ -61,6 +61,7 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 
 + [ユーザー認証プロトコル]
 + [TA間連携プロトコル]
++ [PDSの機能]
 + [PDS権限変更プロトコル]
 + [PDSデータアクセスAPI]
 
@@ -77,6 +78,7 @@ EDOは、Apache License, Version 2.0の下、提供しております。
 
 <!-- 参照 -->
 [OpenID Connect]: http://openid.net/
+[PDSの機能]: https://github.com/realglobe-Inc/edo/blob/master/pds.md
 [PDSデータアクセスAPI]: https://github.com/realglobe-Inc/edo/blob/master/pds_data.md
 [PDS権限変更プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/pds_access_control.md
 [Shibboleth]: http://shibboleth.net/
