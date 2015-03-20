@@ -29,12 +29,18 @@ IdP として、ユーザー認証や TA 間連携の仲介を担うサーバー
 DS として、IdP の選択サービスを提供するサーバー。
 
 
+### [edo-access-controller]
+
+PDS 機能のアクセス制御部分を担う [nginx] モジュール。
+
+
 ### [edo-data-store]
 
 PDS 機能を提供する。
 
 
 <!-- 参照 -->
+[edo-access-controller]: https://github.com/realglobe-Inc/edo-access-controller/
 [edo-access-proxy]: https://github.com/realglobe-Inc/edo-access-proxy/
 [edo-auth]: https://github.com/realglobe-Inc/edo-auth/
 [edo-data-store]: https://github.com/realglobe-Inc/edo-data-store/
