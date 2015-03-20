@@ -59,9 +59,11 @@ EDOの上で構築されたプラットフォームは、以下のようなコ�
 
 現在、EDOは以下の規定によって構成されます。尚、開発中のため、全ての仕様は今後変更される可能性があります。
 
++ [IdPの機能]
 + [ユーザー認証プロトコル]
 + [TA間連携プロトコル]
 + [PDSの機能]
++ [アクセス制御]
 + [PDS権限変更プロトコル]
 + [PDSデータアクセスAPI]
 
@@ -77,10 +79,12 @@ EDOは、Apache License, Version 2.0の下、提供しております。
     * [先導的教育システム実証事業](http://www.soumu.go.jp/main_sosiki/joho_tsusin/kyouiku_joho-ka/sendou.html)にて、プラットフォーム機能の一部としてEDOが採用されました。
 
 <!-- 参照 -->
+[IdPの機能]: https://github.com/realglobe-Inc/edo/blob/master/idp.md
 [OpenID Connect]: http://openid.net/
 [PDSの機能]: https://github.com/realglobe-Inc/edo/blob/master/pds.md
 [PDSデータアクセスAPI]: https://github.com/realglobe-Inc/edo/blob/master/pds_data.md
-[PDS権限変更プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/pds_access_control.md
+[PDS権限変更プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/pds_change_permission.md
 [Shibboleth]: http://shibboleth.net/
 [TA間連携プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/ta_cooperation.md
+[アクセス制御]: https://github.com/realglobe-Inc/edo/blob/master/access_control.md
 [ユーザー認証プロトコル]: https://github.com/realglobe-Inc/edo/blob/master/user_authentication.md
