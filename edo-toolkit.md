@@ -31,12 +31,17 @@ DS として、IdP の選択サービスを提供するサーバー。
 
 ### [edo-access-controller]
 
-PDS 機能のアクセス制御部分を担う [nginx] モジュール。
+PDS のアクセス制御を担う [nginx] モジュール。
+
+
+### [edo-permission-manager]
+
+PDS のアクセス権限を管理するためのサーバー。
 
 
 ### [edo-data-store]
 
-PDS 機能を提供する。
+PDS のデータアクセス部分を提供するサーバー。
 
 
 <!-- 参照 -->
@@ -46,4 +51,5 @@ PDS 機能を提供する。
 [edo-data-store]: https://github.com/realglobe-Inc/edo-data-store/
 [edo-id-provider]: https://github.com/realglobe-Inc/edo-id-provider/
 [edo-idp-selector]: https://github.com/realglobe-Inc/edo-idp-selector/
+[edo-permission-manager]: https://github.com/realglobe-Inc/edo-permission-manager/
 [nginx]: http://nginx.org
