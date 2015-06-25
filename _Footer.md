@@ -1,1 +1,1 @@
-<img src="images/logo_edo_3.png" height="50" style="height:50px;" alt="logo"/> Copyright 2015 [realglobe, Inc.](http://realglobe.jp)
+Copyright 2015 [realglobe, Inc.](http://realglobe.jp)
