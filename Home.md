@@ -1,5 +1,3 @@
-<img src="images/logo_edo_3.png" height="50" style="height:50px;" alt="logo"/> 
-
 # EDO
 
 EDOは、HTTPSベースで構成されたプラットフォーム構築のための仕様セットです。
