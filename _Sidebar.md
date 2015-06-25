@@ -1,1 +1,1 @@
-![logo](wiki/images/logo_edo_1.png)
+![logo](https://github.com/realglobe-Inc/edo/wiki/images/logo_edo_1.png)
