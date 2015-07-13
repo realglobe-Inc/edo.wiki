@@ -77,6 +77,8 @@ EDOは、Apache License, Version 2.0の下、提供しております。
 
 * 2014年度
     * [先導的教育システム実証事業](http://www.soumu.go.jp/main_sosiki/joho_tsusin/kyouiku_joho-ka/sendou.html)にて、プラットフォーム機能の一部としてEDOが採用されました。
+* 2015年度
+    * [株式会社ジンジャーアップ様](http://www.gingerapp.co.jp)の[xAPI/LRSソリューション](http://xapi.co.jp)の学習履歴ポータビリティ実現のための基盤としてEDOが採用されました。([参照](http://www.gingerapp.co.jp/?p=5556))
 
 <!-- 参照 -->
 [IdPの機能]: https://github.com/realglobe-Inc/edo/blob/master/idp.md
