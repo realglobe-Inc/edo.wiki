@@ -43,6 +43,9 @@ PDS のアクセス権限を管理するためのサーバー。
 
 PDS のデータアクセス部分を提供するサーバー。
 
+### [edo-xrs]
+
+xAPI に基づくパーソナルレコード保管システム。
 
 <!-- 参照 -->
 [edo-access-controller]: https://github.com/realglobe-Inc/edo-access-controller/
@@ -52,4 +55,5 @@ PDS のデータアクセス部分を提供するサーバー。
 [edo-id-provider]: https://github.com/realglobe-Inc/edo-id-provider/
 [edo-idp-selector]: https://github.com/realglobe-Inc/edo-idp-selector/
 [edo-permission-manager]: https://github.com/realglobe-Inc/edo-permission-manager/
+[edo-xrs]: https://github.com/realglobe-Inc/edo-xrs/
 [nginx]: http://nginx.org
